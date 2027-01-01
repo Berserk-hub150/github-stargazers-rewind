@@ -65,6 +65,19 @@ GitHub's public event history is useful but not equivalent to the current starga
 
 The extension exposes both numbers deliberately instead of pretending the reconstruction is exact.
 
+### Example: past stars vs current stargazers
+
+| Step | Action             | Current stargazers | WatchEvent history |
+|------|--------------------|--------------------|--------------------|
+| 1    | alice stars        | alice              | alice              |
+| 2    | bob stars          | alice, bob         | alice, bob         |
+| 3    | bob unstars        | alice              | alice, bob         |
+| 4    | carol stars, but the event is missing from the archive | alice, carol | alice, bob |
+
+GitHub's live count is 2 and the reconstruction also finds 2 users,
+but the lists differ: bob no longer stars the repository, and carol
+does but isn't in the history.
+
 ## Privacy
 
 The extension does not ask for a GitHub token. It accesses only:
