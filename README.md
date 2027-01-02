@@ -78,6 +78,13 @@ GitHub's live count is 2 and the reconstruction also finds 2 users,
 but the lists differ: bob no longer stars the repository, and carol
 does but isn't in the history.
 
+## Clearing a cached reconstruction
+
+In the popup, **Cancella cache** removes the locally saved reconstruction for the
+active repository only. Other repositories’ snapshots, other extension data and
+GitHub stars stay unchanged. The popup updates immediately. Reload the open
+stargazers page to refresh what it displays.
+
 ## Privacy
 
 The extension does not ask for a GitHub token. It accesses only:
